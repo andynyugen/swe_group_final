@@ -170,6 +170,7 @@
       <label class="flex flex-col">
         <span class="text-sm font-medium text-gray-700 mb-1">Chart title</span>
         <input
+          aria-label="Chart Title"
           bind:value={chartData.title}
           onchange={updateChartData}
           class="border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500"
@@ -187,18 +188,21 @@
     </div>
     <div class="flex flex-wrap gap-4">
       <button
+        data-testid="generate-chart"
         onclick={generateChartFromData}
         class="bg-orange-500 hover:bg-orange-600 text-white py-2 px-4 rounded-md font-medium"
       >
         Generate Chart
       </button>
       <button
+        data-testid="clear-chart"
         onclick={clearChartData}
         class="bg-white border border-gray-300 hover:bg-gray-50 text-gray-700 py-2 px-4 rounded-md font-medium"
       >
         Clear Chart Data
       </button>
       <button
+        data-testid="save-chart"
         onclick={saveCurrentChart}
         disabled={saveButtonDisabled}
         class="bg-white border border-gray-300 hover:bg-gray-50 text-gray-700 py-2 px-4 rounded-md font-medium disabled:opacity-50 disabled:cursor-not-allowed"
@@ -216,6 +220,7 @@
         <label class="flex flex-col">
           <span class="text-sm font-medium text-gray-700 mb-1">X label</span>
           <input
+            aria-label="X Label"
             bind:value={chartData.xLabel}
             onchange={updateChartData}
             class="border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500"
@@ -224,6 +229,7 @@
         <label class="flex flex-col">
           <span class="text-sm font-medium text-gray-700 mb-1">Y label</span>
           <input
+            aria-label="Y Label"
             bind:value={chartData.yLabel}
             onchange={updateChartData}
             class="border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-orange-500"
@@ -237,6 +243,7 @@
               <label class="text-sm text-gray-600"
                 >X
                 <input
+                  aria-label={`X Value ${i}`}
                   type={type === "bar" ? "text" : "number"}
                   bind:value={pair.x}
                   onchange={updateChartData}
@@ -248,6 +255,7 @@
               <label class="text-sm text-gray-600"
                 >Y
                 <input
+                  aria-label={`Y Value ${i}`}
                   type="number"
                   bind:value={pair.y}
                   onchange={updateChartData}
@@ -270,6 +278,7 @@
     >
       {#if chartData.imageData}
         <img
+          data-testid="chart-image"
           src={chartData.imageData}
           alt="Generated chart"
           class="max-w-full max-h-full"
