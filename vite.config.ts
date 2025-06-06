@@ -8,5 +8,5 @@ export default defineConfig({
 		? {
 				conditions: ['browser']
 			}
-		: undefined
+		: undefined,
 });
