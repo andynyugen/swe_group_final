@@ -6,7 +6,7 @@ import userEvent from '@testing-library/user-event';
 import { expect, test, describe, beforeEach, afterEach, vi } from 'vitest';
 import '@testing-library/jest-dom/vitest';
 import Page from '../src/routes/line/+page.svelte';
-import * as generateChart from '../../src/lib/generateChart';
+import * as generateChart from '../src/lib/generateChart';
 
 describe('Integration Tests', () => {
 	beforeEach(async () => {
