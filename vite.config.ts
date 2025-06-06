@@ -10,6 +10,7 @@ export default defineConfig({
 			}
 		: undefined,
 	test: {
-    	exclude: ['tests/chart.spec.ts', 'playwright.config.ts']
+		include: ['integration/**'],
+    	exclude: ['node_modules', 'tests/chart.spec.ts', 'playwright.config.ts']
   	}
 });
