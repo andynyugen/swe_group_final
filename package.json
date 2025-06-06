@@ -19,13 +19,6 @@
     "test:e2e": "npx playwright test",
     "serve": "vite preview"
   },
-  "vitest": {
-    "test": {
-      "exclude": [
-        "tests/chart.spec.ts", "playwright.config.ts"
-      ]
-    }
-  },
   "devDependencies": {
     "@eslint/compat": "^1.2.5",
     "@eslint/js": "^9.18.0",
