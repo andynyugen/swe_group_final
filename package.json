@@ -21,7 +21,9 @@
   },
   "vitest": {
     "test": {
-      "exclude": ["tests/chart.spec.ts"]
+      "exclude": [
+        "tests/chart.spec.ts", "playwright.config.ts"
+      ]
     }
   },
   "devDependencies": {
@@ -33,6 +35,7 @@
     "@sveltejs/vite-plugin-svelte": "^5.0.0",
     "@tailwindcss/forms": "^0.5.9",
     "@tailwindcss/vite": "^4.0.0",
+    "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/svelte": "^5.2.8",
     "@testing-library/user-event": "^14.6.1",
     "@types/better-sqlite3": "^7.6.12",
